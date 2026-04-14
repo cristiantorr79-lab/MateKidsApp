@@ -98,5 +98,7 @@ Proyecto cerrado funcionalmente para presentación de bootcamp, con flujo comple
 ## Autor
 
 Cristian Torres
+
 Proyecto Final de bootcamp Desarrollo Aplicaciones Moviles Android Trainee
+
 Impartido por Sence dentro del programa Talengo Digital.
